@@ -1,0 +1,40 @@
+cmake_minimum_required(VERSION 3.14)
+project(SimulatedInfusionPump)
+
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED True)
+
+include_directories(include)
+
+# 1. Main Application
+add_executable(InfusionPump src/main.cpp)
+find_package(Threads REQUIRED)
+target_link_libraries(InfusionPump Threads::Threads)
+
+# 2. GoogleTest Setup (Downloads automatically)
+include(FetchContent)
+FetchContent_Declare(
+  googletest
+  URL https://github.com/google/googletest/archive/refs/tags/v1.14.0.zip
+)
+# For Windows: Prevent GTest from overriding /MD with /MT
+set(gtest_force_shared_crt ON CACHE BOOL "" FORCE)
+FetchContent_MakeAvailable(googletest)
+
+# 3. Test Executable
+enable_testing()
+
+add_executable(UnitTests 
+    tests/test_safety.cpp
+    # We don't include main.cpp here! 
+    # But we need the logic. 
+    # Ideally, move logic to a library, but for this demo, we'll just include headers.
+)
+
+target_link_libraries(UnitTests 
+    GTest::gtest_main
+    Threads::Threads
+)
+
+include(GoogleTest)
+gtest_discover_tests(UnitTests)

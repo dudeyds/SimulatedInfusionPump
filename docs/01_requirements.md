@@ -7,7 +7,7 @@ P# Software Requirements Specification (SRS)
 | :--- | :--- | :--- |
 | **SRS-FUNC-001** | The system shall simulate a fluid delivery motor running at a configured rate. | Product Spec |
 | **SRS-FUNC-002** | The system shall simulate an Air-In-Line (AIL) sensor that outputs a boolean state. | Product Spec |
-| **SRS-FUNC-003** | The system shall log all operational state changes to the console. | Debugging |
+| **SRS-FUNC-003** | The system shall log all operational state changes to the consoAle. | Debugging |
 
 ## 2. Safety Requirements (SAFE)
 *Derived from Risk Management Plan (Hazard: Air Embolism)*

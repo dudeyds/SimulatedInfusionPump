@@ -1,0 +1,36 @@
+# --- Build Directories ---
+build/
+bin/
+out/
+lib/
+
+# --- Visual Studio Code ---
+.vscode/
+
+# --- Visual Studio (The IDE) ---
+.vs/
+*.sln
+*.vcxproj
+*.vcxproj.user
+*.vcxproj.filters
+*.tlog
+*.idb
+*.pdb
+*.obj
+*.ipch
+
+# --- Compiled Executables ---
+*.exe
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+
+# --- Specific Binaries for this project ---
+InfusionPump
+UnitTests
+
+# --- OS Junk ---
+.DS_Store
+Thumbs.db
