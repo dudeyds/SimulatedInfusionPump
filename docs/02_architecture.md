@@ -5,7 +5,7 @@ P# Software Architecture Design
 ## 1. High-Level Architecture (HLA)
 The system follows a **Multi-Threaded Control Pattern** with a dedicated **Safety Executive**. This ensures that failure in a functional thread (e.g., infinite loop in the Sensor Driver) does not prevent the system from entering a Safe State.
 
-:::mermaid
+```mermaid
 graph TD
     subgraph NonCritical [Non-Critical Scope]
         UI[UI / Console]
@@ -34,4 +34,4 @@ graph TD
     %% Styling
     style Safety fill:#ffcccc,stroke:#cc0000,stroke-width:2px
     style Shared fill:#e6f3ff,stroke:#3366cc,stroke-width:2px
-:::
+```
