@@ -32,6 +32,9 @@ graph TD
     Sensor-->|Write Alarm|Shared
 
     %% Styling
-    style Safety fill:#ffcccc,stroke:#cc0000,stroke-width:2px
-    style Shared fill:#e6f3ff,stroke:#3366cc,stroke-width:2px
+    style Watchdog fill:#ffcccc,stroke:#cc0000,stroke-width:2px,color:#000
+    style Shared fill:#e6f3ff,stroke:#3366cc,stroke-width:2px,color:#000
+    style UI fill:#f9f9f9,stroke:#333,stroke-width:1px,color:#000
+    style Pump fill:#f9f9f9,stroke:#333,stroke-width:1px,color:#000
+    style Sensor fill:#f9f9f9,stroke:#333,stroke-width:1px,color:#000
 ```
